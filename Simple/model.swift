@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct model {
+class model: ObservableObject {
     
-    var timeString = ""
+    @Published var timeString = ""
     
     let animals = ["🦓","🦓",
                    "🦔","🦔",
@@ -20,11 +20,11 @@ struct model {
                    "🐄","🐄",
                    "🐘","🐘"]
     
-    var matchesFound = 0
-    var findingMatch = false
+    @Published var matchesFound = 0
+    @Published var findingMatch = false
     var lastAnimal: Animal?
     
-    var animalEmojis: [Animal] = []
+    @Published var animalEmojis: [Animal] = []
     
     struct Animal: Identifiable {
         var isVisible = true
@@ -33,7 +33,7 @@ struct model {
         var id: Int
     }
     
-    mutating func NewGame() {
+    func NewGame() {
         matchesFound = 0
         animalEmojis.shuffle()
         for i in animalEmojis.indices {
@@ -50,7 +50,7 @@ struct model {
         NewGame()
     }
     
-    mutating func animalTapped(animal: Animal) {
+    func animalTapped(animal: Animal) {
         let chosenIndex = index(of: animal)
         
         // if there is not a first card chosen
@@ -79,5 +79,24 @@ struct model {
             }
         }
         return 0
+    }
+    
+    @Published var count = 0.0
+    @Published var on = false
+    @Published var newGameString = ""
+    
+    func stopWatch() {
+        DispatchQueue.global().async { [self] in
+            while self.on {
+                DispatchQueue.main.async {
+                if matchesFound == 8 {
+                    on = false
+                    newGameString = " - new game ?"
+                }
+                    count += 0.1
+                }
+                usleep(100000)
+            }
+        }
     }
 }

@@ -11,6 +11,7 @@
 		E14C6226270E77AD00D21169 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14C6225270E77AD00D21169 /* ContentView.swift */; };
 		E14C6228270E77AF00D21169 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E14C6227270E77AF00D21169 /* Assets.xcassets */; };
 		E14C622B270E77AF00D21169 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E14C622A270E77AF00D21169 /* Preview Assets.xcassets */; };
+		E1D4C244270F951B00405C5D /* model.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1D4C243270F951B00405C5D /* model.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +20,7 @@
 		E14C6225270E77AD00D21169 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		E14C6227270E77AF00D21169 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E14C622A270E77AF00D21169 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E1D4C243270F951B00405C5D /* model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = model.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +55,7 @@
 			children = (
 				E14C6223270E77AD00D21169 /* SimpleApp.swift */,
 				E14C6225270E77AD00D21169 /* ContentView.swift */,
+				E1D4C243270F951B00405C5D /* model.swift */,
 				E14C6227270E77AF00D21169 /* Assets.xcassets */,
 				E14C6229270E77AF00D21169 /* Preview Content */,
 			);
@@ -139,6 +142,7 @@
 			files = (
 				E14C6226270E77AD00D21169 /* ContentView.swift in Sources */,
 				E14C6224270E77AD00D21169 /* SimpleApp.swift in Sources */,
+				E1D4C244270F951B00405C5D /* model.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

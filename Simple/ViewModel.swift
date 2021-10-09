@@ -11,6 +11,24 @@ class ViewModel: ObservableObject {
     
     @Published var timeText = "0.0"
     
+    var count = 0.0
+    var timer = Timer()
+    var running = false
+    
+    func startTimer() {
+        guard !running else { return }
+        running = true
+        timer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { timer in
+            self.count += 0.1
+            self.timeText = (String(format: "%.1f", self.count ))
+        }
+    }
+    
+    func stopTimer() {
+        timer.invalidate()
+        running = false
+    }
+    
     let animals = ["🦓","🦓",
                    "🦔","🦔",
                    "🦘","🦘",
@@ -49,11 +67,8 @@ class ViewModel: ObservableObject {
     
     func animalTapped(animal: Animal) {
         let chosenIndex = index(of: animal)
+        startTimer()
         
-        if !on {
-            on = true
-            stopWatch()
-        }
         
         // if there is not a first card chosen
         if !findingMatch {
@@ -67,8 +82,7 @@ class ViewModel: ObservableObject {
             animalEmojis[chosenIndex].isVisible = false;
             findingMatch = false
             if matchesFound == 8 {
-                on = false
-                stopWatch()
+                stopTimer()
                 timeText += " - new game ?"
                 count = 0
                 NewGame()
@@ -88,21 +102,5 @@ class ViewModel: ObservableObject {
             }
         }
         return 0
-    }
-    
-    var count = 0.0
-    var on = false
-    var newGameString = ""
-    
-    func stopWatch() {
-        DispatchQueue.global().async { [self] in
-            while self.on {
-                DispatchQueue.main.async {
-                    timeText = (String(format: "%.1f", count ))
-                }
-                count += 0.1
-                usleep(100000)
-            }
-        }
     }
 }

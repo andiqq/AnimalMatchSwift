@@ -9,7 +9,7 @@ import Foundation
 
 class model: ObservableObject {
     
-    @Published var timeString = ""
+    var timeString = ""
     
     let animals = ["🦓","🦓",
                    "🦔","🦔",
@@ -21,10 +21,10 @@ class model: ObservableObject {
                    "🐘","🐘"]
     
     @Published var matchesFound = 0
-    @Published var findingMatch = false
+    var findingMatch = false
     var lastAnimal: Animal?
     
-    @Published var animalEmojis: [Animal] = []
+    var animalEmojis: [Animal] = []
     
     struct Animal: Identifiable {
         var isVisible = true
@@ -34,6 +34,8 @@ class model: ObservableObject {
     }
     
     func NewGame() {
+        count = 0
+        newGameString = ""
         matchesFound = 0
         animalEmojis.shuffle()
         for i in animalEmojis.indices {
@@ -46,12 +48,16 @@ class model: ObservableObject {
         for i in animals.indices {
             animalEmojis.append(Animal(emoji: animals[i], id: i))
         }
-        
         NewGame()
     }
     
     func animalTapped(animal: Animal) {
         let chosenIndex = index(of: animal)
+        
+        if !on {
+            on = true
+            stopWatch()
+        }
         
         // if there is not a first card chosen
         if !findingMatch {
@@ -82,8 +88,8 @@ class model: ObservableObject {
     }
     
     @Published var count = 0.0
-    @Published var on = false
-    @Published var newGameString = ""
+    var on = false
+    var newGameString = ""
     
     func stopWatch() {
         DispatchQueue.global().async { [self] in

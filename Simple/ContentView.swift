@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @ObservedObject var game: model
+    @StateObject var game = model()
     
     let columns = [
         GridItem(.flexible()),
@@ -20,7 +20,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
             Text("Find all the matching animals")
-                .font(.title)
+                .font(.title2)
                 .fontWeight(.medium)
                 .padding()
             
@@ -29,11 +29,6 @@ struct ContentView: View {
                     animalView(animal: animal)
                         .onTapGesture {
                             game.animalTapped(animal: animal)
-                            print(game.matchesFound)
-                            if !game.on {
-                                game.on = true
-                                game.stopWatch()
-                            }
                         }
                 }
             }
@@ -43,15 +38,10 @@ struct ContentView: View {
                 .onTapGesture {
                     if game.matchesFound == 8 {
                         game.NewGame()
-                        game.count = 0
-                        game.newGameString = ""
                     }
-                    
                 }
         }
     }
-    
-    
 }
 
 struct animalView: View {

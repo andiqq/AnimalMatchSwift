@@ -3,13 +3,13 @@
 //  Simple
 //
 //  Created by Dr. Andreas Plagens on 07.10.21.
-//
+// 
 
 import Foundation
 
-class model: ObservableObject {
+class ViewModel: ObservableObject {
     
-    var timeString = ""
+    @Published var timeText = "0.0"
     
     let animals = ["🦓","🦓",
                    "🦔","🦔",
@@ -20,7 +20,7 @@ class model: ObservableObject {
                    "🐄","🐄",
                    "🐘","🐘"]
     
-    @Published var matchesFound = 0
+    var matchesFound = 0
     var findingMatch = false
     var lastAnimal: Animal?
     
@@ -28,20 +28,16 @@ class model: ObservableObject {
     
     struct Animal: Identifiable {
         var isVisible = true
-        var isMatched = false
         var emoji: String
         var id: Int
     }
     
     func NewGame() {
-        count = 0
-        newGameString = ""
         matchesFound = 0
         animalEmojis.shuffle()
         for i in animalEmojis.indices {
             animalEmojis[i].isVisible = true
         }
-        print (animalEmojis)
     }
     
     init() {
@@ -65,13 +61,20 @@ class model: ObservableObject {
             lastAnimal = animal
             findingMatch = true
             
-        // if there is the first card chosen and the second card matches
+            // if there is the first card chosen and the second card matches
         } else if animal.emoji == lastAnimal!.emoji {
             matchesFound += 1
             animalEmojis[chosenIndex].isVisible = false;
             findingMatch = false
+            if matchesFound == 8 {
+                on = false
+                stopWatch()
+                timeText += " - new game ?"
+                count = 0
+                NewGame()
+            }
             
-        // if there is the first card chosen and the second card does not match
+            // if there is the first card chosen and the second card does not match
         } else {
             animalEmojis[index(of: lastAnimal!)].isVisible = true
             findingMatch = false
@@ -87,7 +90,7 @@ class model: ObservableObject {
         return 0
     }
     
-    @Published var count = 0.0
+    var count = 0.0
     var on = false
     var newGameString = ""
     
@@ -95,12 +98,9 @@ class model: ObservableObject {
         DispatchQueue.global().async { [self] in
             while self.on {
                 DispatchQueue.main.async {
-                if matchesFound == 8 {
-                    on = false
-                    newGameString = " - new game ?"
+                    timeText = (String(format: "%.1f", count ))
                 }
-                    count += 0.1
-                }
+                count += 0.1
                 usleep(100000)
             }
         }

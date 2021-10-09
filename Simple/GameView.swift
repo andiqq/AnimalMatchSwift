@@ -7,8 +7,8 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    @StateObject var game = model()
+struct GameView: View {
+    @ObservedObject var game: ViewModel
     
     let columns = [
         GridItem(.flexible()),
@@ -26,36 +26,25 @@ struct ContentView: View {
             
             LazyVGrid(columns: columns, spacing: 50) {
                 ForEach (game.animalEmojis) { animal in
-                    animalView(animal: animal)
+                    Text(animal.emoji)
+                        .font(Font.system(size: 64))
+                        .opacity(animal.isVisible ? 1 : 0)
                         .onTapGesture {
                             game.animalTapped(animal: animal)
                         }
                 }
             }
-            Text( (String(format: "%.1f", game.count ) + game.newGameString) )
+            
+            Text( game.timeText )
                 .font(.title)
                 .padding()
-                .onTapGesture {
-                    if game.matchesFound == 8 {
-                        game.NewGame()
-                    }
-                }
         }
-    }
-}
-
-struct animalView: View {
-    let animal: model.Animal
-    var body: some View {
-        Text(animal.emoji)
-            .font(Font.system(size: 64))
-            .opacity(animal.isVisible ? 1 : 0)
     }
 }
 
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
-        let game = model()
-        ContentView(game: game)
+        let game = ViewModel()
+        GameView(game: game)
     }
 }

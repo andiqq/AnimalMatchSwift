@@ -7,9 +7,9 @@
 
 import Foundation
 
-class ViewModel: ObservableObject {
+@Observable class ViewModel {
     
-    @Published var timeText = "0.0"
+    var timeText = "0.0"
     
     var count = 0.0
     var timer = Timer()

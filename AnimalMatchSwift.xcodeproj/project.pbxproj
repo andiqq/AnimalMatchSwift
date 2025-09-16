@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		E14C6224270E77AD00D21169 /* SimpleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14C6223270E77AD00D21169 /* SimpleApp.swift */; };
+		E14C6224270E77AD00D21169 /* AnimalMatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14C6223270E77AD00D21169 /* AnimalMatchApp.swift */; };
 		E14C6226270E77AD00D21169 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14C6225270E77AD00D21169 /* GameView.swift */; };
 		E14C6228270E77AF00D21169 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E14C6227270E77AF00D21169 /* Assets.xcassets */; };
 		E14C622B270E77AF00D21169 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E14C622A270E77AF00D21169 /* Preview Assets.xcassets */; };
@@ -15,8 +15,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		E14C6220270E77AD00D21169 /* Simple.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Simple.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E14C6223270E77AD00D21169 /* SimpleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleApp.swift; sourceTree = "<group>"; };
+		E14C6220270E77AD00D21169 /* AnimalMatchSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimalMatchSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E14C6223270E77AD00D21169 /* AnimalMatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalMatchApp.swift; sourceTree = "<group>"; };
 		E14C6225270E77AD00D21169 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
 		E14C6227270E77AF00D21169 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		E14C622A270E77AF00D21169 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -37,7 +37,7 @@
 		E14C6217270E77AD00D21169 = {
 			isa = PBXGroup;
 			children = (
-				E14C6222270E77AD00D21169 /* Simple */,
+				E14C6222270E77AD00D21169 /* AnimalMatchSwift */,
 				E14C6221270E77AD00D21169 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -45,21 +45,21 @@
 		E14C6221270E77AD00D21169 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				E14C6220270E77AD00D21169 /* Simple.app */,
+				E14C6220270E77AD00D21169 /* AnimalMatchSwift.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		E14C6222270E77AD00D21169 /* Simple */ = {
+		E14C6222270E77AD00D21169 /* AnimalMatchSwift */ = {
 			isa = PBXGroup;
 			children = (
-				E14C6223270E77AD00D21169 /* SimpleApp.swift */,
+				E14C6223270E77AD00D21169 /* AnimalMatchApp.swift */,
 				E14C6225270E77AD00D21169 /* GameView.swift */,
 				E1D4C243270F951B00405C5D /* ViewModel.swift */,
 				E14C6227270E77AF00D21169 /* Assets.xcassets */,
 				E14C6229270E77AF00D21169 /* Preview Content */,
 			);
-			path = Simple;
+			path = AnimalMatchSwift;
 			sourceTree = "<group>";
 		};
 		E14C6229270E77AF00D21169 /* Preview Content */ = {
@@ -73,9 +73,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		E14C621F270E77AD00D21169 /* Simple */ = {
+		E14C621F270E77AD00D21169 /* AnimalMatchSwift */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E14C622E270E77AF00D21169 /* Build configuration list for PBXNativeTarget "Simple" */;
+			buildConfigurationList = E14C622E270E77AF00D21169 /* Build configuration list for PBXNativeTarget "AnimalMatchSwift" */;
 			buildPhases = (
 				E14C621C270E77AD00D21169 /* Sources */,
 				E14C621D270E77AD00D21169 /* Frameworks */,
@@ -85,9 +85,9 @@
 			);
 			dependencies = (
 			);
-			name = Simple;
+			name = AnimalMatchSwift;
 			productName = Simple;
-			productReference = E14C6220270E77AD00D21169 /* Simple.app */;
+			productReference = E14C6220270E77AD00D21169 /* AnimalMatchSwift.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,14 +98,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1300;
+				LastUpgradeCheck = 1640;
 				TargetAttributes = {
 					E14C621F270E77AD00D21169 = {
 						CreatedOnToolsVersion = 13.0;
 					};
 				};
 			};
-			buildConfigurationList = E14C621B270E77AD00D21169 /* Build configuration list for PBXProject "Simple" */;
+			buildConfigurationList = E14C621B270E77AD00D21169 /* Build configuration list for PBXProject "AnimalMatchSwift" */;
 			compatibilityVersion = "Xcode 13.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -118,7 +118,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				E14C621F270E77AD00D21169 /* Simple */,
+				E14C621F270E77AD00D21169 /* AnimalMatchSwift */,
 			);
 		};
 /* End PBXProject section */
@@ -141,7 +141,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				E14C6226270E77AD00D21169 /* GameView.swift in Sources */,
-				E14C6224270E77AD00D21169 /* SimpleApp.swift in Sources */,
+				E14C6224270E77AD00D21169 /* AnimalMatchApp.swift in Sources */,
 				E1D4C244270F951B00405C5D /* ViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -184,8 +184,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7K2HLWAMJ8;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -200,7 +202,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -245,8 +247,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7K2HLWAMJ8;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -255,7 +259,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -272,8 +276,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"Simple/Preview Content\"";
-				DEVELOPMENT_TEAM = 7K2HLWAMJ8;
+				DEVELOPMENT_ASSET_PATHS = "\"AnimalMatchSwift/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -281,7 +284,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -302,8 +305,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"Simple/Preview Content\"";
-				DEVELOPMENT_TEAM = 7K2HLWAMJ8;
+				DEVELOPMENT_ASSET_PATHS = "\"AnimalMatchSwift/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -311,7 +313,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -328,7 +330,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		E14C621B270E77AD00D21169 /* Build configuration list for PBXProject "Simple" */ = {
+		E14C621B270E77AD00D21169 /* Build configuration list for PBXProject "AnimalMatchSwift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				E14C622C270E77AF00D21169 /* Debug */,
@@ -337,7 +339,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E14C622E270E77AF00D21169 /* Build configuration list for PBXNativeTarget "Simple" */ = {
+		E14C622E270E77AF00D21169 /* Build configuration list for PBXNativeTarget "AnimalMatchSwift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				E14C622F270E77AF00D21169 /* Debug */,

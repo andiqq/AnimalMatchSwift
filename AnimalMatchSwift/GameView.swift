@@ -8,14 +8,9 @@
 import SwiftUI
 
 struct GameView: View {
-    @ObservedObject var game: ViewModel
+    @State var game: ViewModel
     
-    let columns = [
-        GridItem(.flexible()),
-        GridItem(.flexible()),
-        GridItem(.flexible()),
-        GridItem(.flexible())
-    ]
+    let columns = Array(repeating: GridItem(.flexible()), count: 4)
     
     var body: some View {
         VStack {
